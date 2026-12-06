@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Timer } from 'lucide-react'
-import { campaignTimeLeft } from '../services/firebase.js'
+import { campaignTimeLeft } from '../services/campaign.js'
 
 const pad = (n) => String(n).padStart(2, '0')
 

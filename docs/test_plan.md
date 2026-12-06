@@ -65,7 +65,7 @@ Gunakan tabel di bawah ini sebagai daftar periksa (*checklist*) saat menguji apl
 | ID | Skenario Uji | Langkah Pengujian | Hasil yang Diharapkan | Status | 
 | ----- | ----- | ----- | ----- | ----- | 
 | **TC-01** | Tampilan saat **PO BUKA** | Atur status PO menjadi `buka` di admin, lalu buka halaman utama website. | Papan status atas berwarna hijau segar, menampilkan judul kloter, tanggal pengiriman, dan label ketersediaan kuota. | `[ ]` | 
-| **TC-02** | Tampilan saat **PO TUTUP** | Atur status PO menjadi `tutup` di admin, lalu muat ulang (*refresh*) halaman utama. | Papan status berubah menjadi warna krem lembut bertuliskan PO tutup, dan muncul tombol **"Gabung Info Jadwal PO"**. | `[ ]` | 
+| **TC-02** | Tampilan saat **PO TUTUP** | Atur status PO menjadi `tutup` di admin, lalu muat ulang (*refresh*) halaman utama. | Papan status berubah menjadi warna krem lembut bertuliskan PO tutup, dan muncul tombol **"Kabari saya saat PO buka"**. | `[ ]` | 
 | **TC-03** | Portofolio tetap tampil saat PO Tutup | Dalam kondisi status `tutup`, gulir halaman ke bagian katalog menu. | Seluruh foto dan deskripsi menu tetap tampil rapi sebagai portofolio (halaman tidak kosong). | `[ ]` | 
 | **TC-04** | Kejelasan Kotak Aturan Dapur | Baca bagian penjelasan bahan di halaman utama lewat layar ponsel. | Teks mudah dibaca dan menjelaskan bahwa standar masakan adalah *Vegetarian Tanpa Bawang*, serta bisa *request* 100% vegan atau pakai bawang. | `[ ]` | 
 
@@ -84,7 +84,7 @@ Gunakan tabel di bawah ini sebagai daftar periksa (*checklist*) saat menguji apl
 | ----- | ----- | ----- | ----- | ----- | 
 | **TC-09** | Tombol pesan menu (PO Buka & Menu Aktif) | Pastikan status PO `buka` dan menu aktif PO. Tekan tombol **"Ikut PO via WhatsApp"** pada salah satu menu. | Aplikasi WhatsApp terbuka menuju nomor admin dengan draf pesan otomatis berisi nama menu, kolom jumlah porsi, dan pilihan bahan (*Tanpa Bawang / Pakai Bawang / 100% Vegan*). | `[ ]` | 
 | **TC-10** | Tombol menu arsip (PO Buka, Menu Tidak Ikut PO) | Saat PO `buka`, tekan tombol pada menu yang ditandai tidak ikut kloter PO minggu ini. | Tombol bertuliskan **"Tanya Jadwal Menu Ini"** dan mengarah ke WhatsApp dengan format pertanyaan jadwal. | `[ ]` | 
-| **TC-11** | Tombol Gabung Grup/Saluran Info PO | Saat PO `tutup`, tekan tombol **"Gabung Info Jadwal PO"** di papan status. | Browser langsung mengarahkan ke halaman undangan Grup atau Saluran WhatsApp resmi usaha Anda (atau chat admin, bila tautan grup belum diisi). | `[ ]` | 
+| **TC-11** | Tombol Gabung Grup/Saluran Info PO | Saat PO `tutup`, tekan tombol **"Kabari saya saat PO buka"** di papan status. | Browser langsung mengarahkan ke halaman undangan Grup atau Saluran WhatsApp resmi usaha Anda (atau chat admin, bila tautan grup belum diisi). | `[ ]` | 
 | **TC-12** | Konsultasi Pesanan Acara / Nasi Kotak | Gulir ke bagian **Pesanan Acara**, periksa paket yang ada, lalu tekan tombol **"Konsultasi Acara via WhatsApp"**. | Aplikasi WhatsApp terbuka dengan draf pesan otomatis berisi kolom tanggal acara, estimasi jumlah kotak, dan preferensi bahan. | `[ ]` | 
 | **TC-19** | Pratinjau tautan (Open Graph) | Bagikan tautan website ke chat WhatsApp pribadi, lalu buka tautan yang sama dari bio/caption Instagram. | Tautan menampilkan gambar hidangan unggulan, nama usaha, dan deskripsi singkat (bukan tautan polos tanpa gambar). | `[ ]` | 
 

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Search, SearchX } from 'lucide-react'
-import { getSettings, getMenus, getEvents, FALLBACK_SETTINGS, isCampaignActive } from '../services/firebase.js'
+import { getSettings, getMenus, getEvents, FALLBACK_SETTINGS } from '../services/firebase.js'
+import { isCampaignActive } from '../services/campaign.js'
 import Navbar from '../components/Navbar.jsx'
 import PoBanner from '../components/PoBanner.jsx'
 import CampaignSection from '../components/CampaignSection.jsx'
