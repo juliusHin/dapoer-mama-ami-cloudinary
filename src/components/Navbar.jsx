@@ -13,7 +13,7 @@ export default function Navbar() {
         </nav>
         <a
           href="#katalog"
-          className="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white hover:bg-brand/90"
+          className="rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white hover:bg-brand/90"
         >
           Lihat Menu
         </a>

@@ -34,13 +34,13 @@ function MenuSkeleton() {
   return (
     <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {[0, 1, 2].map((i) => (
-        <div key={i} className="animate-pulse overflow-hidden rounded-xl bg-white shadow-sm">
+        <div key={i} className="animate-pulse border-2 border-ink/80 bg-white p-3 shadow-hard">
           <div className="aspect-[4/3] bg-sand" />
-          <div className="space-y-2 p-4">
+          <div className="space-y-2 px-1 pb-1 pt-3">
             <div className="h-4 w-24 rounded bg-sand" />
             <div className="h-5 w-40 rounded bg-sand" />
             <div className="h-4 w-20 rounded bg-sand" />
-            <div className="h-10 w-full rounded-full bg-sand" />
+            <div className="h-10 w-full rounded-lg bg-sand" />
           </div>
         </div>
       ))}
