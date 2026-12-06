@@ -99,12 +99,8 @@ Daftar periksa sama dengan bagian 8 `PROJECT-BRIEF.md` (nama brand, nomor WA, li
 ## 6. Tahap 5 — Peluncuran / Go-Live
 
 1. Push kode final ke GitHub.
-2. Cloudflare Pages: **Create project → Connect to Git** → pilih repo.
-   * Framework preset: **React (Vite)**
-   * Build command: `npm run build`
-   * Output directory: `dist`
-3. Tambahkan seluruh env vars (bagian 1 dokumen ini) di **Settings > Environment variables**.
-4. Deploy → uji ulang alur penting di domain `.pages.dev` (TC-09, TC-11, TC-12, TC-19, SEC-01).
-5. Bagikan tautan ke media sosial & WhatsApp.
+2. Firebase Hosting: pasang CLI (`npm install -g firebase-tools`), `firebase login` (pemilik proyek), lalu `npm run build && firebase deploy` — konfigurasi hosting ada di `firebase.json`, nilai `.env` sudah tergabung ke hasil build oleh Vite.
+3. Deploy → uji ulang alur penting di domain `.web.app` (TC-09, TC-11, TC-12, TC-19, SEC-01).
+4. Bagikan tautan ke media sosial & WhatsApp.
 
-- **Selesai jika:** Website hidup di `https://namausaha.pages.dev` dan seluruh alur penting lulus di domain produksi.
+- **Selesai jika:** Website hidup di `https://<projectId>.web.app` dan seluruh alur penting lulus di domain produksi.
